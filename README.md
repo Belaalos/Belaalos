@@ -1,6 +1,8 @@
 # Hi, I'm Belal 👋
 
-I'm a software engineering graduate based in Egypt, working towards a career in **software testing and QA automation**. I like finding the bug before the user does, and I'm learning to write tests that other people can read and rerun.
+Software engineering graduate in Cairo, Egypt. I work on the analysis and quality side of software delivery: business analysis documents with requirements, user stories and UAT scenarios, and test suites in Python and JavaScript that other people can read and rerun.
+
+**Experience:** Testing & Automation Intern, e& Egypt (Jul 2026 - Oct 2026) · BSc Software Engineering, Sadat Academy for Management Sciences (2024)
 
 ## What I work with
 
@@ -49,7 +51,18 @@ Manual testing: writing test cases, reporting bugs with steps and screenshots, r
 | [geo-graphql-api-suite](https://github.com/Belaalos/geo-graphql-api-suite) | pytest tests for a public GraphQL API: queries, variables, nested fields, negative cases |
 | [orders-db-validation-suite](https://github.com/Belaalos/orders-db-validation-suite) | SQL data quality checks with pytest on a shop database: nulls, duplicates, foreign keys, totals |
 
+## Business analysis
+
+Five case studies, each a full analysis and design document: business rules, As-Is vs To-Be process, MoSCoW priorities, functional and non-functional requirements, user stories with acceptance criteria, a requirements traceability matrix, UAT scenarios, UML diagrams, an ERD and wireframes.
+
+| Case study | Domain |
+|---|---|
+| [digital-wallet-money-transfer-ba-project](https://github.com/Belaalos/digital-wallet-money-transfer-ba-project) | Fintech: wallet-to-wallet transfers |
+| [hotel-reservation-system-ba-project](https://github.com/Belaalos/hotel-reservation-system-ba-project) | Hospitality: rooms, rates, deposits |
+| [food-delivery-order-management-ba-project](https://github.com/Belaalos/food-delivery-order-management-ba-project) | Food delivery: order lifecycle |
+| [full-house-event-management-ba-project](https://github.com/Belaalos/full-house-event-management-ba-project) | Events: planning and operations |
+| [for-life-travel-booking-ba-project](https://github.com/Belaalos/for-life-travel-booking-ba-project) | Travel: trip booking |
+
 ## Contact
 
 - LinkedIn: [belal-magdy-23sep2001](https://www.linkedin.com/in/belal-magdy-23sep2001)
-- Open to junior QA / test automation roles (on-site, hybrid or remote)
