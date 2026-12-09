@@ -66,3 +66,5 @@ Five case studies, each a full analysis and design document: business rules, As-
 ## Contact
 
 - LinkedIn: [belal-magdy-23sep2001](https://www.linkedin.com/in/belal-magdy-23sep2001)
+
+- Email: [belalmagdy883@gmail.com](mailto:belalmagdy883@gmail.com)
